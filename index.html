@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Líder MotoPeças — Peças & Oficina</title>
+<meta name="description" content="Líder MotoPeças — Loja de peças para motos e oficina mecânica. Peças originais, manutenção e atendimento profissional.">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home"><img src="assets/logo.png" alt="Líder MotoPeças" class="brand-img"><span class="brand-name">Líder MotoPeças</span></a>
+    <nav class="nav" id="nav-desktop"><a href="#home">Home</a><a href="#about">Sobre</a><a href="#services">Serviços</a><a href="#catalog">Peças</a><a href="#contact">Contato</a></nav>
+    <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav id="nav-mobile" class="nav-mobile" aria-hidden="true"><a href="#home">Home</a><a href="#about">Sobre</a><a href="#services">Serviços</a><a href="#catalog">Peças</a><a href="#contact">Contato</a></nav>
+</header>
+
+<main>
+  <section id="home" class="hero" style="background-image:url('assets/hero-motion.webp');background-size:cover;background-position:center;">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Peças e Oficina — Qualidade e Performance</h1>
+        <p>Peças originais, atendimento técnico e serviços rápidos para sua moto.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">Ver Peças</a>
+          <a class="btn btn-outline" href="#contact">Solicitar Orçamento</a>
+          <a class="btn btn-whatsapp" id="hero-wa" href="#" onclick="openWhatsApp();return false;">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-carousel">
+        <div class="carousel-track">
+          <img src="assets/carousel_1.webp" alt="promo 1">
+          <img src="assets/carousel_2.webp" alt="promo 2">
+          <img src="assets/carousel_3.webp" alt="promo 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>Sobre a Líder MotoPeças</h2>
+      <p>Atuamos com loja de peças e oficina mecânica para oferecer soluções completas. Técnicos certificados, peças de qualidade e atendimento transparente.</p>
+      <div class="mvv-grid">
+        <div class="mvv-card"><h3>Missão</h3><p>Garantir segurança e performance para motociclistas.</p></div>
+        <div class="mvv-card"><h3>Visão</h3><p>Ser referência em manutenção e peças na região.</p></div>
+        <div class="mvv-card"><h3>Valores</h3><ul><li>Transparência</li><li>Qualidade</li><li>Rapidez</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>Serviços</h2>
+      <div class="services-grid">
+        <article class="service-card"><h4>Troca de óleo</h4><p>Óleos e filtros de qualidade.</p></article>
+        <article class="service-card"><h4>Revisão completa</h4><p>Checklist e diagnóstico completo.</p></article>
+        <article class="service-card"><h4>Elétrica e Injeção</h4><p>Diagnóstico e reparo.</p></article>
+        <article class="service-card"><h4>Pneus e Balanceamento</h4><p>Troca e balanceamento profissional.</p></article>
+        <article class="service-card"><h4>Suspensão e Freios</h4><p>Manutenção e peças certificadas.</p></article>
+        <article class="service-card"><h4>Instalação de Acessórios</h4><p>Suporte e instalação especializada.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="section catalog">
+    <div class="container">
+      <h2>Catálogo</h2>
+      <div class="catalog-grid">
+
+        <article class="product-card">
+          <img src="assets/produtos/kit-transmissao.webp" alt="Kit Transmissão">
+          <h4>Kit Transmissão</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Kit Transmissão.')">Consultar via WhatsApp</a>
+        </article>
+    
+        <article class="product-card">
+          <img src="assets/produtos/pastilha-freio.webp" alt="Pastilha de Freio">
+          <h4>Pastilha de Freio</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Pastilha de Freio.')">Consultar via WhatsApp</a>
+        </article>
+    
+        <article class="product-card">
+          <img src="assets/produtos/pneu-dianteiro.webp" alt="Pneu 120/70">
+          <h4>Pneu 120/70</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Pneu 120/70.')">Consultar via WhatsApp</a>
+        </article>
+    
+        <article class="product-card">
+          <img src="assets/produtos/oleo-motor.webp" alt="Óleo Sintético 10W40">
+          <h4>Óleo Sintético 10W40</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Óleo Sintético 10W40.')">Consultar via WhatsApp</a>
+        </article>
+    
+        <article class="product-card">
+          <img src="assets/produtos/bateria-moto.webp" alt="Bateria YTX12">
+          <h4>Bateria YTX12</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Bateria YTX12.')">Consultar via WhatsApp</a>
+        </article>
+    
+        <article class="product-card">
+          <img src="assets/produtos/vela-ignicao.webp" alt="Vela de Ignição">
+          <h4>Vela de Ignição</h4>
+          <p class="price">R$ --,--</p>
+          <a href="#" class="btn btn-sm" onclick="openWhatsApp('Olá! Quero consultar disponibilidade do Vela de Ignição.')">Consultar via WhatsApp</a>
+        </article>
+    
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container narrow">
+      <h2>Contato & Orçamento</h2>
+      <form name="contato" method="POST" data-netlify="true" class="contact-form" netlify>
+        <input type="hidden" name="form-name" value="contato">
+        <label for="nome">Nome</label><input id="nome" name="nome" type="text" required>
+        <label for="email">E-mail</label><input id="email" name="email" type="email" required>
+        <label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel">
+        <label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <button type="button" class="btn btn-whatsapp" onclick="openWhatsApp('Olá! Gostaria de um orçamento.')">💬 WhatsApp</button>
+        </div>
+      </form>
+      <aside class="contact-info">
+        <h4>Endereço</h4><p>Rua das Rotax, 124 — Centro, São Paulo - SP</p>
+        <h4>Telefone</h4><p>+55 (11) 98888-7777</p>
+        <h4>Horário</h4><p>Seg - Sex: 08:00 - 18:00 · Sáb: 08:00 - 13:00</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <small>© <span id="year"></span> Líder MotoPeças — Todos os direitos reservados.</small>
+    <nav class="footer-links"><a href="#about">Sobre</a><a href="#services">Serviços</a><a href="#catalog">Peças</a><a href="#contact">Contato</a></nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
